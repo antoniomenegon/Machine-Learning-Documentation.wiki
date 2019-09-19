@@ -5,3 +5,8 @@ This page provides some good resource to start or keep on learning about ML.
 [Intro to ML and NN](https://github.com/antoniomenegon/Machine-Learning-Documentation/wiki/Study-material##Intro-to-ML-and-NN)
 
 ## Intro to ML and NN
+### Courses
+### Books
+* Andriy Burkov's [The one hundread Machine Learning Book](http://themlbook.com/wiki/doku.php)
+### Posts & Websites
+* Great post to start understanding the [basics of Feed Forward NN](http://neuralnetworksanddeeplearning.com/chap1.html)
