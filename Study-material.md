@@ -3,7 +3,9 @@ This page provides some good resource to start or keep on learning about ML.
 
 # Table of Contents
 [Intro to ML and NN](https://github.com/antoniomenegon/Machine-Learning-Documentation/wiki/Study-material##Intro-to-ML-and-NN)
+
 [Focus on specific model architectures](https://github.com/antoniomenegon/Machine-Learning-Documentation/wiki/Study-material##Focus-on-specific-model-architectures)
+
 [Model fine-tuning](https://github.com/antoniomenegon/Machine-Learning-Documentation/wiki/Study-material##Model-fine-tuning)
 
 ## Intro to ML and NN
