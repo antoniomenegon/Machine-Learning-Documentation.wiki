@@ -3,6 +3,8 @@ This page provides some good resource to start or keep on learning about ML.
 
 # Table of Contents
 [Intro to ML and NN](https://github.com/antoniomenegon/Machine-Learning-Documentation/wiki/Study-material##Intro-to-ML-and-NN)
+[Focus on specific model architectures](https://github.com/antoniomenegon/Machine-Learning-Documentation/wiki/Study-material##Focus-on-specific-model-architectures)
+[Model fine-tuning](https://github.com/antoniomenegon/Machine-Learning-Documentation/wiki/Study-material##Model fine-tuning)
 
 ## Intro to ML and NN
 ### Courses
@@ -14,7 +16,7 @@ This page provides some good resource to start or keep on learning about ML.
 
 ## Focus on specific model architectures
 
-## Fine-tune the model training
+## Model fine-tuning
 ### Hyperparameters search
 #### Bayesian Optimization
 * [Practical Guide to Hyperparameters Optimization for Deep Learning Models Share this](https://blog.floydhub.com/guide-to-hyperparameters-search-for-deep-learning-models/): post which explains the pitfalls of common (and old) simple fine-tuning methods and depicts how the __Bayesian Optimizazion__ works
