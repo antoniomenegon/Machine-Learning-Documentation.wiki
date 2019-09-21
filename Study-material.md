@@ -17,6 +17,8 @@ This page provides some good resource to start or keep on learning about ML.
 * Great post to start understanding the [basics of Feed Forward NN](http://neuralnetworksanddeeplearning.com/chap1.html)
 
 ## Focus on specific model architectures
+### Attention Mechanism
+* [Introductory](https://blog.floydhub.com/attention-mechanism/) post on the __Attention Mechanism__.
 
 ## Model fine-tuning
 ### Hyperparameters search
