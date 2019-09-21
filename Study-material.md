@@ -11,3 +11,10 @@ This page provides some good resource to start or keep on learning about ML.
 * Andriy Burkov's [The one hundread Machine Learning Book](http://themlbook.com/wiki/doku.php)
 ### Posts & Websites
 * Great post to start understanding the [basics of Feed Forward NN](http://neuralnetworksanddeeplearning.com/chap1.html)
+
+## Focus on specific model architectures
+
+## Fine-tune the model training
+### Hyperparameters search
+#### Bayesian Optimization
+* [Practical Guide to Hyperparameters Optimization for Deep Learning Models Share this](https://blog.floydhub.com/guide-to-hyperparameters-search-for-deep-learning-models/): post which explains the pitfalls of common (and old) simple fine-tuning methods and depicts how the __Bayesian Optimizazion__ works
