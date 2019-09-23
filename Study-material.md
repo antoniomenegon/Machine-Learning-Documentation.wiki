@@ -23,6 +23,7 @@ This page provides some good resource to start or keep on learning about ML.
 ## Model fine-tuning
 ### Hyperparameters search
 #### Bayesian Optimization
+* [Intro on the Bayesian Optimization](https://towardsdatascience.com/an-introductory-example-of-bayesian-optimization-in-python-with-hyperopt-aae40fff4ff0) technique.
 * [Practical Guide to Hyperparameters Optimization for Deep Learning Models Share this](https://blog.floydhub.com/guide-to-hyperparameters-search-for-deep-learning-models/): post which explains the pitfalls of common (and old) simple fine-tuning methods and depicts how the __Bayesian Optimizazion__ works
 #### Implementations
 * Example of implementation with [Keras](https://www.kaggle.com/mkowoods/keras-hyperparameter-tuning-4-6-in-accuracy).
