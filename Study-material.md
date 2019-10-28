@@ -27,3 +27,7 @@ This page provides some good resource to start or keep on learning about ML.
 * [Practical Guide to Hyperparameters Optimization for Deep Learning Models Share this](https://blog.floydhub.com/guide-to-hyperparameters-search-for-deep-learning-models/): post which explains the pitfalls of common (and old) simple fine-tuning methods and depicts how the __Bayesian Optimizazion__ works
 #### Implementations
 * Example of implementation with [Keras](https://www.kaggle.com/mkowoods/keras-hyperparameter-tuning-4-6-in-accuracy).
+
+## Applications
+### Time series forecasting
+* [Applying Statistical Models and ML](https://www.slideshare.net/PyData/applying-statistical-modeling-and-machine-learning-to-perform-timeseries-forecasting) to perform time series analysis; slides and Colab
